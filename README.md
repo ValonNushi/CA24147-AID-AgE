@@ -19,12 +19,12 @@ TEAM
 - Grant Holder Scientific Representative - Prof Cristiana Palmela Pereira
 - Science Communication Coordinator - Prof Hrvoje Brkic
 - Grant Awarding Coordinator - Prof Cristiana Palmela Pereira
-- WG1 Leader – Medical Imaging Acquisition - Dr Seda 
+- WG1 Leader – Medical Imaging Acquisition - Dr Seda Kotan
 - WG2 Leader – Dataset Creation and Annotation - Dr Ksenija Zelic Mihajlovic
 - WG3 Leader – AI Development and Engineering - Dr Valon Nushi 
-- WG4 Leader – Clinical Validation - Dr 
+- WG4 Leader – Clinical Validation - Prof Dr Cristiana Palmela Pereira
 - WG5 Leader – Data Management and Privacy - Prof Anastasia Mitsea
 - WG6 Leader – Dissemination and Communication - Prof Hrvoje Brkic
 - WG7 Leader – Training and Education - Prof Roberto Cameriere
 - WG3 Vice-Leader - Dr. Ana Margarida Rodrigues
-- WG4 Vice-Leader - Prof. eta Kelmendi
+- WG4 Vice-Leader - Prof. Jeta Kelmendi
