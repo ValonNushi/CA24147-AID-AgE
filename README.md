@@ -1,5 +1,5 @@
 # CA24147-AID-AgE
-<img width="1320" height="1183" alt="IMG_5610" src="https://github.com/user-attachments/assets/bb411cfb-f792-4f3e-a3be-aceefaa73699" />
+<img width="200" height="200" alt="IMG_5610" src="https://github.com/user-attachments/assets/bb411cfb-f792-4f3e-a3be-aceefaa73699" />
 
 *About the project*
 CA24147 – Artificial Intelligence Driven Dental AgEstimation Network (AID-AgE)
@@ -11,7 +11,7 @@ The project aims to foster a collaborative research environment by bringing toge
 AI models will be developed and trained to analyze dental development stages, such as tooth mineralization and root formation, with the aim of automating and improving the accuracy of traditional methods. The software tools developed will be user-friendly to ensure widespread adoption in medical and legal contexts and account for genetic, environmental, and socio-economic factors. The long-term goal is to establish global standards for dental age estimation techniques, with the potential for widespread adoption in both clinical and legal fields.
 This project promises to revolutionize dental age estimation by integrating cutting-edge AI with traditional methods, enhancing precision, and facilitating more reliable and standardized practices worldwide.
 
-<img width="764" height="401" alt="PHOTO-2026-12-09-18-30-14" src="https://github.com/user-attachments/assets/151ff37a-73f9-4de2-95bc-5aca75b70745" />
+<img width="200" height="101" alt="PHOTO-2026-12-09-18-30-14" src="https://github.com/user-attachments/assets/151ff37a-73f9-4de2-95bc-5aca75b70745" />
 
 TEAM
 Chair - Prof Roberto Cameriere
