@@ -14,15 +14,17 @@ This project promises to revolutionize dental age estimation by integrating cutt
 <img width="200" height="101" alt="PHOTO-2026-12-09-18-30-14" src="https://github.com/user-attachments/assets/151ff37a-73f9-4de2-95bc-5aca75b70745" />
 
 TEAM
-Chair - Prof Roberto Cameriere
-Vice-chair - Prof AYSE GULSAHI
-Grant Holder Scientific Representative - Prof Cristiana Palmela Pereira
-Science Communication Coordinator - Prof Hrvoje Brkic
-Grant Awarding Coordinator - Prof Cristiana Palmela Pereira
-WG1 Leader – Medical Imaging Acquisition - Dr Stefano De Luca
-WG2 Leader – Dataset Creation and Annotation - Dr Ksenija Zelic Mihajlovic
-WG3 Leader – AI Development and Engineering - Dr Valon Nushi 
-WG4 Leader – Clinical Validation - Dr Lise Malfroy Camine
-WG5 Leader – Data Management and Privacy - Prof Anastasia Mitsea
-WG6 Leader – Dissemination and Communication - Prof Hrvoje Brkic
-WG7 Leader – Training and Education - Prof Roberto Cameriere
+- Chair - Prof Roberto Cameriere
+- Vice-chair - Prof AYSE GULSAHI
+- Grant Holder Scientific Representative - Prof Cristiana Palmela Pereira
+- Science Communication Coordinator - Prof Hrvoje Brkic
+- Grant Awarding Coordinator - Prof Cristiana Palmela Pereira
+- WG1 Leader – Medical Imaging Acquisition - Dr Seda 
+- WG2 Leader – Dataset Creation and Annotation - Dr Ksenija Zelic Mihajlovic
+- WG3 Leader – AI Development and Engineering - Dr Valon Nushi 
+- WG4 Leader – Clinical Validation - Dr 
+- WG5 Leader – Data Management and Privacy - Prof Anastasia Mitsea
+- WG6 Leader – Dissemination and Communication - Prof Hrvoje Brkic
+- WG7 Leader – Training and Education - Prof Roberto Cameriere
+- WG3 Vice-Leader - Dr. Ana Margarida Rodrigues
+- WG4 Vice-Leader - Prof. eta Kelmendi
